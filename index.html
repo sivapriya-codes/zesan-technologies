@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZESAN Technologies | Web Design & Digital Solutions</title>
+    <link rel="icon" type="image/png" href="zesan-logo.png">
+<meta name="description" content="ZESAN Technologies creates modern, responsive websites and digital solutions for businesses.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #082B63;
+        }
+
+        header {
+            background: #082B63;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+            background: #f3f6fc;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .btn {
+    background: #082B63;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #00B4FF;
+    transform: translateY(-3px);
+}
+
+        section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .services {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .service {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 15px;
+    flex: 1 1 200px;
+    border: 1px solid #e1e8f0;
+    box-shadow: 0 5px 20px rgba(8, 43, 99, 0.08);
+    transition: 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(8, 43, 99, 0.15);
+}
+
+        footer {
+            background: #082B63;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+         .logo {
+        height: 55px;
+        width: auto;
+        object-fit: contain;
+    }
+    
+/* Mobile-friendly design */
+     @media (max-width: 768px) 
+{
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .services {
+        flex-direction: column;
+    }
+}
+.back-top {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    color: #082B63;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-top:hover {
+    color: #00B4FF;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="zesan-logo.png"
+         alt="ZESAN Technologies Logo"
+         class="logo">
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to ZESAN Technologies</h1>
+
+    <h2>We Build Digital Experiences</h2>
+
+    <p>
+        Helping businesses grow with modern websites,
+        creative designs and smart digital solutions.
+    </p>
+
+    <a href="#services" class="btn">Explore Our Services</a>
+    <a href="#contact" class="btn">Contact Us</a>
+</section>
+
+<section id="about">
+    <h2>Who We Are</h2>
+
+    <p>
+        ZESAN Technologies is a digital solutions brand
+        focused on helping businesses build their online presence.
+    </p>
+
+    <p>
+        We create modern, responsive and user-friendly
+        websites designed to support business growth.
+    </p>
+
+    <h3>Our Mission</h3>
+
+    <p>
+        To make digital technology simple, accessible
+        and useful for everyone.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="service">
+            <h3>Website Development</h3>
+            <p>Modern websites for businesses.</p>
+        </div>
+
+        <div class="service">
+            <h3>Portfolio Design</h3>
+            <p>Professional personal websites.</p>
+        </div>
+
+        <div class="service">
+            <h3>Landing Pages</h3>
+            <p>Attractive pages for products and services.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Our Projects</h2>
+    <p>Explore our digital creations.</p>
+
+    <div class="services">
+        <div class="service">
+            <h3>Business Website</h3>
+            <p>A modern website concept for small businesses.</p>
+        </div>
+
+        <div class="service">
+            <h3>Portfolio Website</h3>
+            <p>A clean portfolio design for professionals.</p>
+        </div>
+
+        <div class="service">
+            <h3>Landing Page</h3>
+            <p>A responsive landing page concept.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact ZESAN Technologies</h2>
+
+    <p>Let's build something amazing together!</p>
+
+    <a href="https://wa.me/919677907106"
+       class="btn"
+       target="_blank">
+       Chat With Us on WhatsApp
+    </a>
+    <p>
+    Email:
+    <a href="mailto:vsu1731@gmail.com">
+        vsu1731@gmail.com
+    </a>
+</p>
+</section>
+<footer>
+    <h3>ZESAN Technologies</h3>
+
+    <p>Building Your Digital Future</p>
+
+    <p>
+        Home | About | Services | Projects | Contact
+    </p>
+
+    <p>© 2026 ZESAN Technologies. All rights reserved.</p>
+    <a href="#home" class="back-top">↑ Back to Top</a>
+</footer>
+
+</body>
+</html>
+21
